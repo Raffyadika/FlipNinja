@@ -86,9 +86,9 @@
             // obstacle
             // 
             this.obstacle.Image = global::Game1.Properties.Resources.obstacleFN1;
-            this.obstacle.Location = new System.Drawing.Point(251, 300);
+            this.obstacle.Location = new System.Drawing.Point(251, 224);
             this.obstacle.Name = "obstacle";
-            this.obstacle.Size = new System.Drawing.Size(124, 300);
+            this.obstacle.Size = new System.Drawing.Size(205, 376);
             this.obstacle.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.obstacle.TabIndex = 5;
             this.obstacle.TabStop = false;
@@ -99,7 +99,7 @@
             this.obstacle1.Image = global::Game1.Properties.Resources.obstacleFN1;
             this.obstacle1.Location = new System.Drawing.Point(518, -18);
             this.obstacle1.Name = "obstacle1";
-            this.obstacle1.Size = new System.Drawing.Size(124, 300);
+            this.obstacle1.Size = new System.Drawing.Size(230, 387);
             this.obstacle1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.obstacle1.TabIndex = 6;
             this.obstacle1.TabStop = false;
